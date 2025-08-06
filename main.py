@@ -1,7 +1,7 @@
 import pyttsx3, sys
 import speech_recognition as sr
 import google.generativeai as genai
-genai.configure(api_key='AIzaSyAAPSdw-L37Z6uonoWzEDdAnSz7Do770Eg')
+genai.configure(api_key='******')
 
 engine = pyttsx3.init()
 engine.say("Jarvis is ready")    #once the program starts running
